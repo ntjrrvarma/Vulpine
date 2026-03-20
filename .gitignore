@@ -1,0 +1,9 @@
+venv/
+data/memory/
+data/logs/
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+output/

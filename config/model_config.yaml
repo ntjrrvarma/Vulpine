@@ -1,0 +1,26 @@
+primary_model: "qwen2.5-coder:7b"
+fallback_model: "qwen2.5-coder:7b"
+
+model_settings:
+  temperature: 0.7
+  num_ctx: 8192
+  top_p: 0.9
+
+routing:
+  code: "qwen2.5-coder:7b"
+  reasoning: "qwen2.5-coder:7b"
+  planning: "qwen2.5-coder:7b"
+  conversation: "qwen2.5-coder:7b"
+  validation: "qwen2.5-coder:7b"
+
+notes: >
+  Single model setup for 4GB VRAM stability.
+  All tasks route to qwen2.5-coder:7b.
+  When upgrading to Claude API — replace primary_model
+  with claude-sonnet-4-6 and update the ollama
+  calls to anthropic SDK. Architecture stays identical.
+
+upgrade_path:
+  current: "ollama local — free, private, stable"
+  next: "groq API — faster, still free tier"
+  future: "claude-sonnet-4-6 — smartest, paid"
